@@ -6,7 +6,6 @@ assignees: []
 body:
   - type: markdown
     attributes:
-      heading: Feature Request
       value: |
         We love hearing your ideas. Please describe the problem you are trying to solve before describing the solution — this helps us understand the trade-offs.
 

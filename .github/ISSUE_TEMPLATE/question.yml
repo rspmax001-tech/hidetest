@@ -6,7 +6,6 @@ assignees: []
 body:
   - type: markdown
     attributes:
-      heading: Question
       value: |
         Use this template when you have a usage question or a setup problem that is not clearly a bug or a feature request. For general discussion, prefer the Discussions tab (see the link at the top of the issue chooser).
 

@@ -6,7 +6,6 @@ assignees: []
 body:
   - type: markdown
     attributes:
-      heading: Documentation Issue
       value: |
         Use this for typos, broken links, missing examples, unclear explanations, or anything else about the project's documentation.
 

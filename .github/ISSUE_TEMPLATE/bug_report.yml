@@ -6,7 +6,6 @@ assignees: []
 body:
   - type: markdown
     attributes:
-      heading: Bug Report
       value: |
         Thanks for taking the time to report a bug. Please fill out the template below so we can reproduce and fix it quickly.
 
