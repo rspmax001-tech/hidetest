@@ -1,0 +1,62 @@
+name: ❓ Question / Help
+description: Ask a question about how to use the project or troubleshoot a setup issue.
+title: "[Question]: "
+labels: ["question"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      heading: Question
+      value: |
+        Use this template when you have a usage question or a setup problem that is not clearly a bug or a feature request. For general discussion, prefer the Discussions tab (see the link at the top of the issue chooser).
+
+  - type: textarea
+    id: question
+    attributes:
+      label: What is your question?
+      description: Be as specific as possible. Include the exact command, code snippet, or UI action you are trying.
+      placeholder: |
+        How do I configure the CLI to use a custom registry mirror?
+        I tried setting `REGISTRY_URL=...` but the build still pulls from the default registry.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted
+    attributes:
+      label: What have you tried so far?
+      description: Steps you have already attempted and the result of each one.
+      placeholder: |
+        1. Read the README — no mention of registry config
+        2. Searched existing issues for "registry" — found #45 but the solution does not apply to v2
+        3. Set `REGISTRY_URL` env var — no effect
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of the project you are using.
+      placeholder: e.g. v2.1.0
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime version, relevant tooling versions.
+      placeholder: |
+        OS: macOS 14.2
+        Node: 20.10.0
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any other context, links, logs, or screenshots that might help.
+    validations:
+      required: false

@@ -1,0 +1,55 @@
+name: 📚 Documentation Issue
+description: Report missing, incorrect, or unclear documentation.
+title: "[Docs]: "
+labels: ["documentation"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      heading: Documentation Issue
+      value: |
+        Use this for typos, broken links, missing examples, unclear explanations, or anything else about the project's documentation.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of documentation issue
+      description: What kind of problem is this?
+      options:
+        - Typo / grammar
+        - Incorrect or outdated information
+        - Missing information
+        - Broken link
+        - Unclear or confusing explanation
+        - Missing example
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: File path or URL where the issue is.
+      placeholder: e.g. docs/getting-started.md#installation, https://example.com/api#auth
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: What is wrong with the documentation, and what should it say instead?
+      placeholder: |
+        Current text: "Run `npm install` to install dependencies."
+        Suggested text: "Run `npm install` from the project root to install dependencies."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, related issues, or anything else that helps.
+    validations:
+      required: false

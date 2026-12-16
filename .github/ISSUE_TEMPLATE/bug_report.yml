@@ -1,0 +1,114 @@
+name: 🐛 Bug Report
+description: Report something that is broken, behaves incorrectly, or produces an unexpected result.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      heading: Bug Report
+      value: |
+        Thanks for taking the time to report a bug. Please fill out the template below so we can reproduce and fix it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+      placeholder: e.g. The application crashes when I click the "Save" button.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Ordered steps to reproduce the behavior. Include any sample input, code snippets, or commands.
+      placeholder: |
+        1. Go to '...'
+        2. Run '...'
+        3. Click on '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: A clear and concise description of what you expected to happen.
+      placeholder: The button should save the record and display a success toast.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What actually happens. Include error messages, stack traces, or screenshots.
+      placeholder: |
+        Error: TypeError: cannot read property 'id' of undefined
+          at saveHandler (app.js:42)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version, commit hash, or release tag where the bug occurs.
+      placeholder: e.g. v1.2.3, commit abc1234, main @ 2024-01-15
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How much does this impact you?
+      options:
+        - Low — minor inconvenience, easy workaround
+        - Medium — affects core functionality, has workaround
+        - High — blocks important workflow, no workaround
+        - Critical — data loss, security issue, complete outage
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime version, browser, hardware, etc.
+      placeholder: |
+        OS: Ubuntu 22.04
+        Node: 20.10.0
+        Browser: Chrome 120
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any other relevant information — related issues, links, screenshots, logs, or research.
+      placeholder: |
+        - Related issue: #123
+        - Logs:
+          ```
+          [error] something went wrong
+          ```
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-submission checklist
+      description: Please confirm each item before submitting.
+      options:
+        - label: I have searched existing issues to make sure this is not a duplicate.
+          required: true
+        - label: I have reproduced the bug on the latest `main` branch.
+          required: true
+        - label: I have included all relevant logs, screenshots, and environment details.
+          required: true
